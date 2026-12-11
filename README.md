@@ -23,6 +23,7 @@ Things I run into while working as a backend engineer, written up as short pages
 | Page | Topic |
 | ---- | ----- |
 | [Design Patterns](https://github.com/Abdelrahman-7z7/backend-handbook/wiki/Design-Patterns) | 10 patterns every backend ends up using: Repository, Factory, Singleton, Strategy, Observer, Builder, Adapter, Decorator, CQRS and Circuit Breaker |
+| [Caching](https://github.com/Abdelrahman-7z7/backend-handbook/wiki/Caching) | 16 caching concepts: hit rate, cache-aside, TTL, eviction, key design, write patterns, stampede, avalanche, penetration, CDN, distributed caching, hot keys and failover |
 
 More pages are added over time.
 
