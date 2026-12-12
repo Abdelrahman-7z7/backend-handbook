@@ -31,7 +31,22 @@ More pages are added over time.
 
 ## 👀 A quick taste
 
-A peek from the Design Patterns page: how a **Circuit Breaker** protects your app when a service you depend on goes down.
+### ⚡ Caching: why a cache can save your database
+
+A database that handles 5K requests/s can still serve far more traffic when most reads never reach it. At a 90% hit rate, 10K reads a second turn into just 1K on the database.
+
+```mermaid
+flowchart LR
+    R(["10K reads/s"]) --> C{"Cache"}
+    C -->|"90% hit: 9K/s"| H["Served from the cache"]
+    C -->|"10% miss: 1K/s"| DB[("Database<br/>can handle 5K/s")]
+```
+
+And the traps the page covers: a cache **stampede**, an **avalanche** of expiring keys, **hot keys**, and more.
+
+### 🔌 Design Patterns: how a Circuit Breaker protects you
+
+How a **Circuit Breaker** protects your app when a service you depend on goes down.
 
 ```mermaid
 stateDiagram-v2
